@@ -102,7 +102,7 @@ jobs:
       - name: Initialize Capacitor Android Project
         run: |
           npm init -y
-          npm install @capacitor/core@latest @capacitor/cli@latest @capacitor/android@latest @capacitor/share@latest @capacitor/filesystem@latest
+          npm install @capacitor/core@8 @capacitor/cli@8 @capacitor/android@8 @capacitor/share@8 @capacitor/filesystem@8
           if [ ! -f "capacitor.config.json" ]; then
             cat << 'EOF' > capacitor.config.json
           {
